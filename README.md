@@ -1,3 +1,5 @@
+This is just a test thing I'm doing while more or less following along with "Learn React with Typescript"
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
